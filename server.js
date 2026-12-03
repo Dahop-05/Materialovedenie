@@ -5,7 +5,7 @@ const app = express();
 const PORT = 3000;
 
 // ===== 2. Middleware =====
-app.use(express.static('public'));
+app.use(express.static('.'));
 app.use(express.json());
 
 // ===== 3. Подключение к базе данных =====
